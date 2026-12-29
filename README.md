@@ -11,7 +11,8 @@ Free skills that teach Claude and other AI agents how to do creator marketing jo
 5. [Vet a YouTube creator before you sponsor](creator-vetting-check): Check a creator for fit and red flags: views trend, comments, past sponsors and audience.
 6. [Turn a brand brief into a creator shortlist](brief-to-creator-shortlist): Read a brand's website, write a one-page creator brief, then build a YouTube shortlist from it.
 7. [Write a YouTube creator outreach email](creator-outreach-email): A short first email and one follow-up that ask a creator for a sponsorship rate.
-8. [Check a sponsored video went live right](sponsored-video-check): Check the read, link, code, disclosure and early views on a live sponsored YouTube video.
+8. [Get introduced to a YouTube creator](creator-intro-request): Pick the creators you want to meet and ask for an intro instead of sending a cold email.
+9. [Check a sponsored video went live right](sponsored-video-check): Check the read, link, code, disclosure and early views on a live sponsored YouTube video.
 
 Each folder holds one `SKILL.md`, a plain text file you can read before you use it and edit to fit how your team works.
 
